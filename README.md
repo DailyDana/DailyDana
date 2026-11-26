@@ -1,26 +1,28 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="İsmail Bilgehan Kazancı — Manufacturing Engineer: statistical process control, quality, line balancing" width="100%">
+  <img src="assets/header-light.svg" alt="İsmail Bilgehan Kazancı — Manufacturing Engineer: statistical process control, quality, fixtures, CAD" width="100%">
 </picture>
 
-I'm a manufacturing engineer. I build tools that turn shop-floor measurements into decisions: control charts, process capability, measurement system analysis and line balancing. Each one is verified against textbook and commercial-software results.
+I'm a manufacturing engineer. I build tools that turn shop-floor measurements into decisions: control charts, process capability, measurement system analysis, fixture verification and line balancing. Each one is verified against textbook and commercial-software results.
 
-*İmalat mühendisiyim. Üretim hattındaki ölçümden karar çıkaran araçlar yazıyorum: kontrol grafikleri, proses yeterliliği, ölçüm sistemi analizi, hat dengeleme. Her aracı ders kitabı ve ticari yazılım sonuçlarıyla birebir karşılaştırarak doğruluyorum.*
+*İmalat mühendisiyim. Üretim hattındaki ölçümden karar çıkaran araçlar yazıyorum: kontrol grafikleri, proses yeterliliği, ölçüm sistemi analizi, fikstür doğrulama, hat dengeleme. Her aracı ders kitabı ve ticari yazılım sonuçlarıyla birebir karşılaştırarak doğruluyorum.*
 
-🔧 **Now:** process-capability-analyzer v0.2.0 is out (crossed Gage R&R). Next up: a design-for-manufacturability checker.
+🔧 **Now:** process-capability-analyzer v0.5.0 is out: attribute charts (p, np, c, u), Phase I/II limits, and every index expandable into its formula. Next up: a design-for-manufacturability checker for injection moulding.
 
 ### Projects
 
 <p>
-<a href="https://github.com/DailyDana/process-capability-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-a-dark.svg"><img src="assets/card-a-light.svg" alt="process-capability-analyzer — SPC, Cp/Cpk, Gage R&R, 890 tests" width="49%"></picture></a>
-<a href="https://github.com/DailyDana/hoffmann-line-balancing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-b-dark.svg"><img src="assets/card-b-light.svg" alt="hoffmann-line-balancing — SALBP-1 line balancing, 127 tests" width="49%"></picture></a>
-<a href="https://dailydana.github.io/projeler/cad-calismalari/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-c-dark.svg"><img src="assets/card-c-light.svg" alt="CAD work — SolidWorks and Siemens NX assemblies and drawings" width="49%"></picture></a>
-<a href="https://github.com/DailyDana/CodecDelta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-d-dark.svg"><img src="assets/card-d-light.svg" alt="CodecDelta — lossy audio codec comparison tool, 617 tests" width="49%"></picture></a>
-<a href="https://github.com/DailyDana/Aniflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-e-dark.svg"><img src="assets/card-e-light.svg" alt="Aniflow — anime upscaling and frame interpolation GUI" width="49%"></picture></a>
-<a href="https://dailydana.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-f-dark.svg"><img src="assets/card-f-light.svg" alt="dailydana.github.io — portfolio site" width="49%"></picture></a>
+<a href="https://github.com/DailyDana/process-capability-analyzer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-a-dark.svg"><img src="assets/card-a-light.svg" alt="process-capability-analyzer — SPC, Cp/Cpk, Gage R&amp;R, Phase I/II, 1143 tests" width="49%"></picture></a>
+<a href="https://github.com/DailyDana/fikstur-kontrol"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-b-dark.svg"><img src="assets/card-b-light.svg" alt="fikstur-kontrol — checking and locating fixture verification (3-2-1 datums, pins, clamps, GO/NO-GO), 101 tests" width="49%"></picture></a>
+<a href="https://github.com/DailyDana/hoffmann-line-balancing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-c-dark.svg"><img src="assets/card-c-light.svg" alt="hoffmann-line-balancing — SALBP-1 line balancing, 127 tests" width="49%"></picture></a>
+<a href="https://github.com/DailyDana/fiber-composite-calculator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-d-dark.svg"><img src="assets/card-d-light.svg" alt="fiber-composite-calculator — fibre composite strength with step-by-step math and PDF report, 334 tests" width="49%"></picture></a>
+<a href="https://dailydana.github.io/projeler/cad-calismalari/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-e-dark.svg"><img src="assets/card-e-light.svg" alt="CAD work — SolidWorks and Siemens NX assemblies and drawings" width="49%"></picture></a>
+<a href="https://github.com/DailyDana/CodecDelta"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-f-dark.svg"><img src="assets/card-f-light.svg" alt="CodecDelta — lossy audio codec comparison tool, 617 tests" width="49%"></picture></a>
 </p>
 
-Live demos: [SPC analyzer](https://spc-analyzer.streamlit.app) · [line balancing](https://hoffmann-line-balancing.streamlit.app)
+Live demos: [SPC analyzer](https://spc-analyzer.streamlit.app) · [line balancing](https://hoffmann-line-balancing.streamlit.app) · [composite calculator](https://fiber-composite-calculator.streamlit.app) · [Delta PLC ladder simulator](https://delta-plc-sim.delidana-lab.workers.dev) (Turkish)
+
+Also: [Aniflow](https://github.com/DailyDana/Aniflow) (video upscaling GUI) · [mpv config](https://github.com/DailyDana/mpv-player-anime4k-rife-frame-interpolation-config) · [ccusage status bar](https://github.com/DailyDana/ccusage-statusbar) (VS Code extension)
 
 ### Toolbox
 
@@ -28,7 +30,7 @@ Live demos: [SPC analyzer](https://spc-analyzer.streamlit.app) · [line balancin
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/bom-dark.svg">
-  <img src="assets/bom-light.svg" alt="Bill of materials: Python, Streamlit, pytest + GitHub Actions, SolidWorks, Siemens NX, GLSL/Lua, HTML/CSS/JS" width="100%">
+  <img src="assets/bom-light.svg" alt="Bill of materials: Python, Streamlit, pytest + GitHub Actions, SolidWorks, Siemens NX, build123d, GLSL/Lua, HTML/CSS/JS" width="100%">
 </picture>
 
 ---

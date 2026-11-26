@@ -70,7 +70,7 @@ def header():
 <g class="mute" font-size="11" text-anchor="middle">{zones}<text x="14" y="69">A</text><text x="14" y="154">B</text><text x="14" y="239">C</text></g>
 <path class="l" d="M181 6v16M340 6v16M500 6v16M660 6v16M820 6v16M6 107h16M6 192h16"/>
 <g class="typ"><text class="ink" x="52" y="98" font-size="58" font-weight="600" letter-spacing="1">İSMAİL BİLGEHAN KAZANCI</text>
-<text class="mute" x="54" y="128" font-size="18" letter-spacing="1.4">MANUFACTURING ENGINEER  —  STATISTICAL PROCESS CONTROL · QUALITY · LINE BALANCING</text></g>
+<text class="mute" x="54" y="128" font-size="18" letter-spacing="1.4">MANUFACTURING ENGINEER  —  STATISTICAL PROCESS CONTROL · QUALITY · FIXTURES · CAD</text></g>
 <g class="d"><path d="M52 146v12M612 146v12M52 152h560"/></g><path class="df" d="M52 152l9-3v6zM612 152l-9-3v6z"/>
 <g transform="translate(52,176)">
  <path class="l" d="M0 10h560M0 82h560" stroke-dasharray="5 4"/><path class="l" d="M0 46h560"/>
@@ -82,7 +82,7 @@ def header():
 <g transform="translate(680,170)">
  <rect class="s" width="298" height="108" stroke-width="1.2"/><path class="s" d="M0 36h298M0 72h298M96 0v108M200 72v36" stroke-width=".8"/>
  <g class="mute" font-size="10" letter-spacing="1.2"><text x="8" y="14">DRAWN BY</text><text x="8" y="50">LOCATION</text><text x="8" y="86">SHEET</text><text x="208" y="86">SCALE</text></g>
- <g class="ink" font-size="17"><text x="104" y="27">DailyDana</text><text x="104" y="63">Bursa, Türkiye</text><text x="104" y="99">github.com</text><text x="246" y="99">1 : 1</text></g>
+ <g class="ink" font-size="17"><text x="104" y="27">DailyDana</text><text x="104" y="63">Bursa / Ankara, TR</text><text x="104" y="99">github.com</text><text x="246" y="99">1 : 1</text></g>
 </g>'''
     return svg(1000, 300, body, css)
 
@@ -169,10 +169,34 @@ def site():
             '<text class="mute" x="256" y="123" font-size="10">TITLE BLOCK</text>')
 
 
+def fixture():
+    # 3-2-1 yerleştirme: sac parça, A düzlemi pedleri, yuvarlak + elmas pim, bağlama oku
+    return ('<rect class="l" x="20" y="120" width="392" height="20"/>'
+            '<rect class="soft" x="70" y="62" width="292" height="40"/><rect class="s" x="70" y="62" width="292" height="40" stroke-width="1.4"/>'
+            '<g class="d" stroke-width="1.2"><rect x="88" y="102" width="26" height="18"/><rect x="203" y="102" width="26" height="18"/><rect x="318" y="102" width="26" height="18"/></g>'
+            '<g class="ink" font-size="11"><text x="94" y="154">A1</text><text x="209" y="154">A2</text><text x="324" y="154">A3</text></g>'
+            '<circle class="d" cx="140" cy="82" r="7" stroke-width="1.4"/><path class="d" d="M292 75l7 7-7 7-7-7z" stroke-width="1.4"/>'
+            '<g class="mute" font-size="11"><text x="128" y="56">B  Ø9 e7</text><text x="278" y="56">C  ◇</text></g>'
+            '<path class="a" d="M216 12v38" stroke-width="1.4"/><path class="af" d="M216 56l-5-9h10z"/>'
+            '<text class="af" x="224" y="26" font-size="11">CLAMP</text>'
+            '<text class="mute" x="0" y="16" font-size="11">3-2-1 · GO / NO-GO</text>')
+
+
+def composite():
+    # gerilme-şekil değiştirme: lif, kompozit, matris
+    return ('<path class="l" d="M20 150h400M20 150V10"/>'
+            '<polyline class="s" stroke-width="1.2" points="20,150 60,140 120,128 200,118 300,112 400,108"/>'
+            '<polyline class="d" stroke-width="1.6" points="20,150 150,60 158,56"/><circle class="af" cx="158" cy="56" r="3"/>'
+            '<polyline class="s" stroke-width="1.6" points="20,150 110,36 114,34"/>'
+            '<g class="mute" font-size="11"><text x="120" y="32">fibre</text><text x="166" y="54">composite</text><text x="350" y="102">matrix</text>'
+            '<text x="420" y="146">ε</text><text x="4" y="14">σ</text></g>'
+            '<text class="mute" x="250" y="40" font-size="11">rule of mixtures · Callister ch. 16</text>')
+
+
 def bom():
-    rows = [("1", "Python", "Language", "NumPy · SciPy · pandas"), ("2", "Streamlit", "Interface", "2 live demos"),
-            ("3", "pytest + GitHub Actions", "Verification", "1,600+ tests, CI green"),
-            ("4", "SolidWorks", "CAD", "assemblies + drawings"), ("5", "Siemens NX", "CAD", "assemblies"),
+    rows = [("1", "Python", "Language", "NumPy · SciPy · pandas"), ("2", "Streamlit", "Interface", "3 live demos"),
+            ("3", "pytest + GitHub Actions", "Verification", "2,300+ tests, CI green"),
+            ("4", "SolidWorks · Siemens NX", "CAD", "assemblies + drawings"), ("5", "build123d · cad-khana", "CAD as code", "fixture verification"),
             ("6", "GLSL · Lua", "Image processing", "mpv shaders"), ("7", "HTML · CSS · JS", "Web", "dependency-free portfolio")]
     W, rh = 1000, 30
     H = 40 + rh * (len(rows) + 1) + 20
@@ -193,12 +217,12 @@ def bom():
     return svg(W, H, out)
 
 
-CARDS = [("A", "process-capability-analyzer", "SPC · Cp/Cpk · Gage R&amp;R · live demo", "890 tests", spc),
-         ("B", "hoffmann-line-balancing", "SALBP-1 line balancing · 5 languages · live demo", "127 tests", hoffmann),
-         ("C", "CAD work", "cannon models, assemblies, drawings", "drawing PDFs", cad),
-         ("D", "CodecDelta", "lossy audio codec comparison tool", "617 tests", codec),
-         ("E", "Aniflow", "anime upscaling + interpolation GUI", "v1.5", aniflow),
-         ("F", "dailydana.github.io", "portfolio site · TR / EN", "no dependencies", site)]
+CARDS = [("A", "process-capability-analyzer", "SPC · Cp/Cpk · Gage R&amp;R · Phase I/II · live demo", "1143 tests", spc),
+         ("B", "fikstur-kontrol", "fixture verification: datums, pins, clamps", "101 tests · CI", fixture),
+         ("C", "hoffmann-line-balancing", "SALBP-1 line balancing · 5 languages · live demo", "127 tests", hoffmann),
+         ("D", "fiber-composite-calculator", "composite strength · step-by-step math · PDF", "334 tests", composite),
+         ("E", "CAD work", "SolidWorks + Siemens NX assemblies, drawings", "drawing PDFs", cad),
+         ("F", "CodecDelta", "lossy audio codec comparison tool", "617 tests", codec)]
 
 
 def render_all():
